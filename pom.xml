@@ -6,7 +6,7 @@
 
   <groupId>com.fiap.mecanica</groupId>
   <artifactId>mecanica-shared-kernel</artifactId>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
   <packaging>jar</packaging>
   <name>mecanica-shared-kernel</name>
   <description>VOs genéricos compartilhados pelos microsserviços da Mecânica API</description>
